@@ -1,4 +1,0 @@
-starport_rescue
-.DS_Store
-*.ppm
-!Makefile
