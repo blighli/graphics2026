@@ -1,0 +1,18 @@
+/build/
+/build_verify_*/
+/cmake-build-*/
+/submission_check*/
+/.idea/
+.DS_Store
+/backups/
+/screenshots/
+*.log
+/assets/materials/
+/assets/models/AntlerCrane/
+/assets/models/Guqin/
+/assets/models/PeachVase/
+# 上层规则将 .obj 当作编译产物，这四个文件是实际运行的网格。
+!/assets/models/BronzeBell/BMBronzeBoBell02.obj
+!/assets/models/Jiangshan/Jiangshan.obj
+!/assets/models/Jiangshan/Complete.obj
+!/assets/models/YuanJar/YuanJar.obj
