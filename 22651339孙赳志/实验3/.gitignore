@@ -1,0 +1,5 @@
+model_viewer
+.DS_Store
+*.ppm
+!Makefile
+!assets/observatory.obj
