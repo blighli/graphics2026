@@ -1,0 +1,66 @@
+newmtl Silk00
+Kd 1 1 1
+Ks 0.012 0.012 0.012
+Ns 10
+map_Kd silk00.jpg
+newmtl Silk01
+Kd 1 1 1
+Ks 0.012 0.012 0.012
+Ns 10
+map_Kd silk01.jpg
+newmtl Silk02
+Kd 1 1 1
+Ks 0.012 0.012 0.012
+Ns 10
+map_Kd silk02.jpg
+newmtl Silk03
+Kd 1 1 1
+Ks 0.012 0.012 0.012
+Ns 10
+map_Kd silk03.jpg
+newmtl Silk04
+Kd 1 1 1
+Ks 0.012 0.012 0.012
+Ns 10
+map_Kd silk04.jpg
+newmtl Silk05
+Kd 1 1 1
+Ks 0.012 0.012 0.012
+Ns 10
+map_Kd silk05.jpg
+newmtl Silk06
+Kd 1 1 1
+Ks 0.012 0.012 0.012
+Ns 10
+map_Kd silk06.jpg
+newmtl Silk07
+Kd 1 1 1
+Ks 0.012 0.012 0.012
+Ns 10
+map_Kd silk07.jpg
+newmtl Silk08
+Kd 1 1 1
+Ks 0.012 0.012 0.012
+Ns 10
+map_Kd silk08.jpg
+newmtl Silk09
+Kd 1 1 1
+Ks 0.012 0.012 0.012
+Ns 10
+map_Kd silk09.jpg
+newmtl Brocade
+Kd 0.18 0.225 0.176
+Ks 0.035 0.035 0.035
+Ns 18
+newmtl Ochre
+Kd 0.54 0.32 0.105
+Ks 0.12 0.12 0.12
+Ns 48
+newmtl Sandalwood
+Kd 0.068 0.025 0.012
+Ks 0.11 0.11 0.11
+Ns 55
+newmtl RolledSilk
+Kd 0.39 0.285 0.135
+Ks 0.04 0.04 0.04
+Ns 24

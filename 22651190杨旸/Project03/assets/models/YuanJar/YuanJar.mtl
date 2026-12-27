@@ -1,0 +1,5 @@
+newmtl Porcelain
+Kd 1 1 1
+Ks 0.32 0.32 0.32
+Ns 120
+map_Kd blue.png
