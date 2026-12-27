@@ -1,0 +1,32 @@
+newmtl enamel
+Kd 0.025 0.145 0.154
+Ks 0.32 0.32 0.32
+Ns 64
+newmtl leather
+Kd 0.018 0.068 0.072
+Ks 0.12 0.12 0.12
+Ns 18
+newmtl graphite
+Kd 0.014 0.019 0.025
+Ks 0.28 0.28 0.28
+Ns 52
+newmtl brass
+Kd 0.72 0.38 0.115
+Ks 0.86 0.86 0.86
+Ns 88
+newmtl ivory
+Kd 0.95 0.84 0.54
+Ks 0.26 0.26 0.26
+Ns 42
+newmtl steel
+Kd 0.38 0.43 0.47
+Ks 0.72 0.72 0.72
+Ns 76
+newmtl ruby
+Kd 0.74 0.036 0.016
+Ks 0.46 0.46 0.46
+Ns 58
+newmtl glass
+Kd 0.012 0.043 0.092
+Ks 0.95 0.95 0.95
+Ns 125
