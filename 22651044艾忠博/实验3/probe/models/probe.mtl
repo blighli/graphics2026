@@ -1,0 +1,120 @@
+newmtl Ceramic
+Kd 0.84 0.875 0.92
+Ks 0.34 0.34 0.34
+Ns 52
+Ke 0 0 0
+
+newmtl Reflector
+Kd 0.783 0.808 0.843
+Ks 0.23 0.23 0.23
+Ns 34
+Ke 0 0 0
+
+newmtl Mist
+Kd 0.55 0.64 0.71
+Ks 0.4 0.4 0.4
+Ns 40
+Ke 0 0 0
+
+newmtl Titanium
+Kd 0.31 0.37 0.48
+Ks 0.78 0.78 0.78
+Ns 52
+Ke 0 0 0
+
+newmtl Silver
+Kd 0.64 0.73 0.83
+Ks 0.88 0.88 0.88
+Ns 78
+Ke 0 0 0
+
+newmtl Carbon
+Kd 0.075 0.1 0.15
+Ks 0.29 0.29 0.29
+Ns 40
+Ke 0 0 0
+
+newmtl Black
+Kd 0.016 0.026 0.046
+Ks 0.16 0.16 0.16
+Ns 40
+Ke 0 0 0
+
+newmtl Brass
+Kd 0.85 0.445 0.114
+Ks 0.98 0.72 0.36
+Ns 48
+Ke 0 0 0
+
+newmtl Copper
+Kd 0.72 0.244 0.06
+Ks 0.8 0.44 0.15
+Ns 28
+Ke 0 0 0
+
+newmtl Foil
+Kd 0.96 0.54 0.097
+Ks 1 0.73 0.27
+Ns 24
+Ke 0 0 0
+
+newmtl Gold
+Kd 0.99 0.695 0.25
+Ks 0.98 0.81 0.51
+Ns 45
+Ke 0 0 0
+
+newmtl Lens
+Kd 0.015 0.125 0.24
+Ks 0.74 0.86 1
+Ns 96
+Ke 0 0 0
+
+newmtl Glass
+Kd 0.03 0.26 0.52
+Ks 0.6 0.9 1
+Ns 90
+Ke 0 0 0
+
+newmtl Blue
+Kd 0.04 0.18 0.55
+Ks 0.48 0.48 0.48
+Ns 60
+Ke 0 0 0
+
+newmtl Solar
+Kd 0.035 0.143 0.43
+Ks 0.34 0.42 0.59
+Ns 68
+Ke 0 0 0
+
+newmtl Indigo
+Kd 0.064 0.14 0.36
+Ks 0.38 0.38 0.38
+Ns 60
+Ke 0 0 0
+
+newmtl Busbar
+Kd 0.39 0.62 0.85
+Ks 0.55 0.55 0.55
+Ns 50
+Ke 0 0 0
+
+newmtl Orange
+Kd 0.9 0.19 0.025
+Ks 0.27 0.27 0.27
+Ns 40
+Ke 0 0 0
+
+newmtl Cyan
+Kd 0.015 0.26 0.45
+Ks 0.3 0.3 0.3
+Ns 45
+Ke 0.1 0.77 1
+
+newmtl Signal
+Kd 0.6 0.018 0.012
+Ks 0.2 0.2 0.2
+Ns 40
+Ke 1 0.055 0.02
+

@@ -1,0 +1,2 @@
+# The course-wide *.obj rule also matches Wavefront model files.
+!probe/models/*.obj
