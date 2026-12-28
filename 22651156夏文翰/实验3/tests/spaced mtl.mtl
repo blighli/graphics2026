@@ -1,0 +1,12 @@
+# MTL file with spaces in filename, lowercase keys, -s 2-arg scale option, Kd 0 0 0 with map_Kd, and newmtl default
+newmtl default
+Kd 0.60 0.55 0.50
+Ks 0.25 0.25 0.25
+Ns 36.0
+
+newmtl tricky_tex
+Kd 0.0 0.0 0.0
+Ks 0.2 0.2 0.2
+Ns 64.0
+map_Kd -s 2.0 2.0 ../assets/textures/walnut_albedo.jpg
+map_bump -bm 1.2 ../assets/textures/walnut_normal.png

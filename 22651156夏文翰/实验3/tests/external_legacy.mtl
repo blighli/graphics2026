@@ -1,0 +1,6 @@
+# Legacy MTL without PBR Pm/Pr tokens
+newmtl legacy_stone
+Kd 0.72 0.68 0.62
+Ks 0.30 0.30 0.30
+Ns 48.0
+map_Kd ../assets/textures/walnut_albedo.jpg

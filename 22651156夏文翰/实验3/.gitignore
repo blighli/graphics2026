@@ -1,0 +1,6 @@
+build/
+build-*/
+*.ppm
+!*.obj
+!assets/*.obj
+!tests/*.obj
