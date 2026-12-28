@@ -1,0 +1,6 @@
+stb_image.h (v2.34)
+Source: https://github.com/nothings/stb
+Author: Sean Barrett and contributors
+
+This software is dual-licensed to the public domain (Unlicense) and under the
+MIT License. See the full license block at the bottom of stb_image.h.

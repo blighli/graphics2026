@@ -1,0 +1,5 @@
+# Out-of-range face index fixture: loader must fail cleanly without mutating previous model
+v 0.0 0.0 0.0
+v 1.0 0.0 0.0
+v 0.0 1.0 0.0
+f 1 2 99
