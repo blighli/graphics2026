@@ -1,0 +1,61 @@
+newmtl ink
+Kd 0.1451 0.1804 0.2431
+newmtl iron
+Kd 0.2549 0.3137 0.3961
+newmtl slate
+Kd 0.3451 0.3804 0.4627
+newmtl steel
+Kd 0.5373 0.5804 0.6118
+newmtl ice
+Kd 0.7294 0.8471 0.8118
+newmtl brass
+Kd 0.9020 0.6745 0.3451
+newmtl gold
+Kd 1.0000 0.8392 0.5294
+newmtl copper
+Kd 0.7137 0.4078 0.2588
+newmtl rust
+Kd 0.5216 0.2471 0.2000
+newmtl timber
+Kd 0.3294 0.2000 0.2275
+newmtl cedar
+Kd 0.5333 0.2706 0.2196
+newmtl oak
+Kd 0.6784 0.3961 0.2627
+newmtl plank
+Kd 0.8275 0.5412 0.3412
+newmtl plaster
+Kd 1.0000 0.8902 0.6745
+newmtl ivory
+Kd 1.0000 0.9451 0.7725
+newmtl roof
+Kd 0.7843 0.2667 0.1961
+newmtl tile
+Kd 0.9255 0.3765 0.2510
+newmtl wine
+Kd 0.5098 0.1765 0.2039
+newmtl ridge
+Kd 1.0000 0.6039 0.3333
+newmtl teal
+Kd 0.1373 0.4706 0.4863
+newmtl jade
+Kd 0.3137 0.6667 0.6039
+newmtl deep
+Kd 0.1255 0.3216 0.3804
+newmtl glass
+Kd 0.1412 0.2784 0.4000
+newmtl sky
+Kd 0.4706 0.7255 0.7490
+newmtl lamp
+Kd 1.0000 0.7412 0.3059
+Ke 1.0 0.54 0.10
+newmtl red
+Kd 0.8471 0.1725 0.2039
+newmtl cream
+Kd 1.0000 0.9529 0.8235
+newmtl leaf
+Kd 0.3882 0.5804 0.2471
+newmtl lime
+Kd 0.6706 0.8196 0.3333
+newmtl blue
+Kd 0.1608 0.4549 0.5961

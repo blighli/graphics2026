@@ -1,0 +1,7 @@
+build/
+screenshots/
+.local-deps/
+__pycache__/
+
+# Wavefront 模型是程序资源。
+!assets/keep.obj
