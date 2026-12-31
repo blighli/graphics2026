@@ -1,0 +1,7 @@
+# Wavefront 网格与编译器的 .obj 文件同名后缀
+!assets/qinglan.obj
+/build-win/
+/build/
+/out/
+shots/
+frames/
