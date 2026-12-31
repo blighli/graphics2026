@@ -1,0 +1,34 @@
+# CMake build output and local configuration
+/build/
+/build-*/
+/cmake-build-*/
+/out/build/
+/CMakeFiles/
+/CMakeCache.txt
+/cmake_install.cmake
+/compile_commands.json
+/CMakeUserPresets.json
+/_deps/
+/ModelViewer
+/ModelViewer.exe
+
+# Local viewer settings and temporary captures
+imgui.ini
+/preview_shots/
+/verify_output/
+
+# OS and IDE metadata
+.DS_Store
+Thumbs.db
+/.idea/
+/.vs/
+*.xcuserstate
+xcuserdata/
+
+# Python and Blender working files
+__pycache__/
+*.py[cod]
+/.venv/
+*.blend[0-9]*
+
+# Keep models/*.obj (Wavefront assets) and images/ tracked.
