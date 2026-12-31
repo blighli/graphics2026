@@ -1,0 +1,4 @@
+# 仓库根规则把模型文件当作编译产物；保留本实验的 Wavefront 文件。
+!assets/qinglan.obj
+__pycache__/
+shots/
