@@ -1,0 +1,107 @@
+newmtl Jade
+Kd 0.012 0.204 0.16
+Ks 0.19 0.29 0.26
+Ns 84
+
+newmtl DeepJade
+Kd 0.008 0.084 0.073
+Ks 0.13 0.19 0.18
+Ns 70
+
+newmtl Pine
+Kd 0.009 0.042 0.039
+Ks 0.075 0.11 0.1
+Ns 52
+
+newmtl Vermilion
+Kd 0.58 0.035 0.016
+Ks 0.25 0.14 0.1
+Ns 72
+
+newmtl Oxide
+Kd 0.23 0.012 0.009
+Ks 0.095 0.05 0.04
+Ns 48
+
+newmtl Brass
+Kd 0.8 0.406 0.083
+Ks 0.94 0.61 0.24
+Ns 134
+
+newmtl PaleGold
+Kd 0.96 0.68 0.25
+Ks 0.97 0.81 0.53
+Ns 112
+
+newmtl Copper
+Kd 0.54 0.156 0.055
+Ks 0.61 0.32 0.15
+Ns 105
+
+newmtl Nickel
+Kd 0.45 0.5 0.51
+Ks 0.72 0.79 0.82
+Ns 118
+
+newmtl Steel
+Kd 0.126 0.16 0.18
+Ks 0.43 0.49 0.52
+Ns 60
+
+newmtl Gunmetal
+Kd 0.033 0.046 0.055
+Ks 0.21 0.23 0.25
+Ns 72
+
+newmtl Iron
+Kd 0.016 0.022 0.029
+Ks 0.095 0.12 0.14
+Ns 48
+
+newmtl Black
+Kd 0.005 0.007 0.01
+Ks 0.025 0.029 0.035
+Ns 24
+
+newmtl Timber
+Kd 0.154 0.063 0.031
+Ks 0.07 0.054 0.036
+Ns 24
+
+newmtl Timber2
+Kd 0.1 0.042 0.024
+Ks 0.056 0.046 0.034
+Ns 21
+
+newmtl Oak
+Kd 0.37 0.13 0.045
+Ks 0.12 0.076 0.045
+Ns 30
+
+newmtl Ivory
+Kd 0.96 0.837 0.604
+Ks 0.12 0.13 0.1
+Ns 55
+
+newmtl Enamel
+Kd 0.01 0.028 0.038
+Ks 0.094 0.1 0.11
+Ns 95
+
+newmtl Glass
+Kd 0.56 0.29 0.04
+Ks 0.8 0.61 0.36
+Ns 135
+Ke 2.8 1.35 0.37
+
+newmtl Ruby
+Kd 0.45 0.012 0.005
+Ks 0.8 0.32 0.12
+Ns 110
+Ke 1 0.032 0.012
+
+newmtl Fire
+Kd 0.8 0.135 0.007
+Ks 0.2 0.1 0.05
+Ns 22
+Ke 2.8 0.35 0.01
