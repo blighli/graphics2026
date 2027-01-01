@@ -1,0 +1,9 @@
+# 构建产物
+build/
+.cache/
+
+# 仓库根目录的 .gitignore 会把 *.obj 当作编译中间文件、把 *.so* 当作构建产物忽略；
+# 这里显式放行随实验一起提交的模型与 Assimp 运行库。
+!assets/models/*.obj
+!src/lib/assimp/lib/*.so
+!src/lib/assimp/lib/*.so.*
