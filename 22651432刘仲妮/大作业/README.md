@@ -10,7 +10,7 @@
 
 ## 编译与运行
 
-项目使用 **C++20**，依赖 macOS 系统框架，已在 Apple 芯片 Mac 上测试。安装 Xcode 命令行工具和 CMake 3.24 或更高版本后，在项目根目录执行以下命令。
+项目使用 **C++20**，依赖 macOS 系统框架。请先安装 Xcode 命令行工具和 CMake 3.24 或更高版本，再进入课程仓库中的 `22651432刘仲妮/大作业/` 目录执行以下命令。
 
 ```sh
 cmake -S . -B build -DCMAKE_BUILD_TYPE=Release
@@ -49,16 +49,6 @@ open build/Town16.app
 - [Main.mm](src/Main.mm) 使用 Objective-C++、AppKit 和 WebKit 管理应用窗口与界面。[Film.mm](src/Film.mm) 使用 AVFoundation 播放开场短片。
 - [JavaScript 脚本](game/src) 负责界面交互、场景编排、剧情和部分玩法逻辑，通过 [Bridge.mm](src/Bridge.mm) 调用 C++ 模块。
 - [GLSL 着色器](shaders) 处理场景光照、阴影、水面及天气效果。
-
-## 自动化测试
-
-完成编译后，在项目根目录运行全部 8 项测试。
-
-```sh
-ctest --test-dir build --output-on-failure
-```
-
-[Mechanics.cpp](tests/Mechanics.cpp) 检查路径避障、居民日程、批量采收和节日判定等规则。[其余测试](tests) 覆盖游戏交互、季节变化、剧情、画面显示和开场播放。测试截图和测试存档写入 `build/checks/`，与玩家存档分开存放。
 
 ## 第三方库与素材
 
