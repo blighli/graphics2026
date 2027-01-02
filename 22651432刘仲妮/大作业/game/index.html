@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+ <meta charset="utf-8">
+ <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+ <meta name="theme-color" content="#a0e0de">
+ <title>十六小镇 · MBTI Town</title>
+ <link rel="stylesheet" href="src/style.css">
+</head>
+<body class="title">
+ <div id="sky"></div>
+ <canvas id="world" aria-label="十六小镇 3D 游戏画面"></canvas>
+ <div id="brand">
+  <svg width="68" height="65" viewBox="0 0 80 76" aria-hidden="true">
+  <path d="M18 30V14H28V22" fill="#dc7946" stroke="#fffdf6" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M12 38L6 35L38 8L72 34L65 38V61L39 67L12 60Z" fill="#fffdf6" stroke="#fffdf6" stroke-width="9" stroke-linejoin="round"/>
+  <path d="M18 32V13H28V25" fill="#d77946"/><path d="M12 32L38 15L65 33V60L39 65L12 59Z" fill="#f9ca79"/><path d="M39 24L65 34V60L39 65Z" fill="#f39754"/>
+  <path d="M19 31L38 17L56 33V62L39 65L19 60Z" fill="#fff0bd"/><path d="M4 34L36 6L52 12L74 34L55 37L37 20L13 39Z" fill="#368666"/>
+  <path d="M36 6L52 12L74 34L56 31Z" fill="#60b96c"/><path d="M29 64V49Q38 38 46 49V64" fill="#296e5b"/><circle cx="41.5" cy="55" r="1.6" fill="#ffce62"/><circle cx="37.4" cy="34" r="5" fill="#e3904d" stroke="#fffef2" stroke-width="2"/>
+  <path d="M7 60Q-1 45 13 43Q27 42 25 62Z" stroke="#fffdf6" stroke-width="4" fill="#64b461"/><path d="M52 64Q48 49 60 49Q77 42 73 61Z" stroke="#fffdf6" stroke-width="4" fill="#8dcc62"/>
+  <path d="M66 0Q67 9 74 10Q66 12 65 20Q64 11 57 10Q65 9 66 0" fill="#ffba39" stroke="white" stroke-width="2"/>
+  </svg>
+  <div>十六小镇<small>MBTI TOWN</small></div>
+ </div>
+ <section id="titleScreen" aria-label="游戏首页">
+  <h1 id="townLogo" aria-label="十六小镇 · MBTI Town"></h1>
+  <div class="startActions">
+   <button id="begin" data-act="begin"><span data-icon="play"></span><span id="beginLabel">开始游戏</span></button>
+   <button id="loadGame" data-act="load"><span data-icon="folder"></span>加载存档</button>
+   <button id="configure" data-act="settings"><span data-icon="gear"></span>游戏设置</button>
+  </div>
+ </section>
+ <nav id="system"></nav>
+ <main id="creator">
+  <section id="stage" aria-label="角色预览，可左右拖动旋转">
+   <button class="round spin left" data-act="rotate:-1" aria-label="向左旋转" data-icon="left"></button>
+   <button class="round spin right" data-act="rotate:1" aria-label="向右旋转" data-icon="right"></button>
+   <div id="nametag"></div>
+  </section>
+  <section id="panel" class="paper">
+   <div class="heading">
+    <h1><span data-icon="sprout"></span>选择人格</h1>
+    <div id="stylePages" hidden>
+     <button data-act="page:-1" aria-label="上一页发型" data-icon="left"></button>
+     <span id="stylePageNumber" aria-live="polite"></span>
+     <button data-act="page:1" aria-label="下一页发型" data-icon="right"></button>
+     <button data-act="types" class="finishStyle">选好了</button>
+    </div>
+    <button data-act="random" class="random"><span data-icon="dice"></span>随机</button>
+   </div>
+   <div id="types"></div>
+   <div id="catalog" hidden></div>
+   <div class="perforation"></div>
+   <div id="nameRow" class="pick"><label for="nickname"><span data-icon="edit"></span>昵称</label>
+    <div class="namefield"><input id="nickname" placeholder="给自己取个名字" maxlength="12" autocomplete="off" spellcheck="false" aria-label="昵称"><small id="namecount">0/12</small></div>
+   </div>
+   <div id="custom"></div>
+   <button class="primary" id="movein" data-act="enter">搬入小镇 <span data-icon="arrow"></span></button>
+  </section>
+ </main>
+ <div id="hud" hidden>
+  <div id="playerbar"></div>
+  <button id="clock" title="小镇时钟 · T" aria-label="小镇时钟" data-act="clock"></button>
+  <div id="lifeBar"></div>
+  <aside id="firstSteps" aria-label="新手指引" hidden></aside>
+  <button id="guidePin" data-act="guide:pin" aria-label="走到小花指引的位置" hidden></button>
+  <div id="tools"></div>
+  <div id="popLife"></div>
+  <div id="labels"></div>
+  <div id="me"></div>
+  <div id="controls"></div>
+  <div id="room-tools"></div>
+  <div id="hint"></div>
+ </div>
+ <div id="overlay" hidden></div>
+ <div id="toast" role="status"></div>
+ <section id="arrivalFilm" role="dialog" aria-modal="true" aria-label="开场故事，一封春日来信" hidden>
+  <canvas id="welcomeMovie" width="1280" height="720" aria-label="一封春日来信"></canvas>
+  <div id="filmHeading" aria-hidden="true"></div>
+  <div id="filmText" role="status" aria-atomic="true"></div>
+  <div id="filmNotice" role="status"></div>
+  <div class="filmBar">
+   <button id="filmPlay" aria-label="暂停"></button>
+   <button id="filmSound"></button>
+   <button id="filmLeave"></button>
+  </div>
+  <progress id="filmProgress" aria-label="短片播放进度" value="0" max="36"></progress>
+ </section>
+ 
+ <script src="vendor/scene-data.js"></script>
+ <script src="src/native.js"></script>
+ <script src="src/data.js"></script>
+ <script src="src/paths.js"></script>
+ <script src="src/routines.js"></script>
+ <script src="src/stories.js"></script>
+ <script src="src/geometry.js"></script>
+ <script src="src/features.js"></script>
+ <script src="src/hair.js"></script>
+ <script src="src/clothes.js"></script>
+ <script src="src/actor.js"></script>
+ <script src="src/nature.js"></script>
+ <script src="src/backdrop.js"></script>
+ <script src="src/icons.js"></script>
+ <script src="src/craft.js"></script>
+ <script src="src/bakery.js"></script>
+ <script src="src/farm.js"></script>
+ <script src="src/corners.js"></script>
+ <script src="src/districts.js"></script>
+ <script src="src/venue.js"></script>
+ <script src="src/library.js"></script>
+ <script src="src/greenhouse.js"></script>
+ <script src="src/studio.js"></script>
+ <script src="src/park.js"></script>
+ <script src="src/town.js"></script>
+ <script src="src/room.js"></script>
+ <script src="src/movement.js"></script>
+ <script src="src/atlas.js"></script>
+ <script src="src/game.js"></script>
+ <script src="src/chat.js"></script>
+ <script src="src/clock.js"></script>
+ <script src="src/places.js"></script>
+ <script src="src/settings.js"></script>
+ <script src="src/saves.js"></script>
+ <script src="src/title.js"></script>
+ <script src="src/journal.js"></script>
+ <script src="src/social.js"></script>
+ <script src="src/companions.js"></script>
+ <script src="src/dishes.js"></script>
+ <script src="src/hobbies.js"></script>
+ <script src="src/moments.js"></script>
+ <script src="src/momentArt.js"></script>
+ <script src="src/events.js"></script>
+ <script src="src/camera.js"></script>
+ <script src="src/field.js"></script>
+ <script src="src/angler.js"></script>
+ <script src="src/neighbors.js"></script>
+ <script src="src/commons.js"></script>
+ <script src="src/welcome.js"></script>
+ <script src="src/app.js"></script>
+</body>
+</html>
