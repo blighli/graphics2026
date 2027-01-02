@@ -1,0 +1,10 @@
+.DS_Store
+/build*/
+/cmake-build-*/
+/out/
+/checks/
+*.app/
+*.dSYM/
+/.cache/
+.cache-*
+xcuserdata/
